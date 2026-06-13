@@ -4,7 +4,7 @@ import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from "rec
 import "./App.css";
 
 const API = "http://localhost:5000";
-const OWM = "ff5ea89894482a989e0c902111ca4d69";
+const OWM = "";
 
 // ─────────────────────────────────────────────
 // 105 FAMOUS PLACES
